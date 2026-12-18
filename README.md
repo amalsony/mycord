@@ -23,4 +23,4 @@ Type a message and press Enter to send it. To test a conversation, start another
 
 ## Credit
 
-This project is adapeted from my systems programming course at Penn State (CMPSC 311). Dr. Alexandar Devic created the original MyCord systems programming project and the Python server (`server.py`) included in this repository.
+This project is adapted from my systems programming course at Penn State (CMPSC 311). Dr. Alexandar Devic created the original MyCord systems programming project and the Python server (`server.py`) included in this repository.
